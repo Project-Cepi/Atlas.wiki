@@ -30,6 +30,6 @@ An example of this in JSON would be:
   "shouldSave": true,
   "loader": "MINESTOM",
   "autoChunkLoad": true,
-  "spawn": {"x":5, "y": 5, z: "5", "pitch": 0, "yaw": 0}
+  "spawn": {"x":5, "y": 5, "z": "5", "pitch": 0, "yaw": 0}
 }
 ```
